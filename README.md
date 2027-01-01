@@ -309,6 +309,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/mani-sai-12/Problem-Solving/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/mani-sai-12/Problem-Solving/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/mani-sai-12/Problem-Solving/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/mani-sai-12/Problem-Solving/tree/master/0349-intersection-of-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mani-sai-12/Problem-Solving/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/mani-sai-12/Problem-Solving/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -403,4 +404,8 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/mani-sai-12/Problem-Solving/tree/master/0496-next-greater-element-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mani-sai-12/Problem-Solving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
